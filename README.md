@@ -19,3 +19,6 @@ This is a Java-based CRUD application to manage student records.
 
 ## Author
 Sahana Kabothu
+
+## Update
+Minor improvements and cleanup
